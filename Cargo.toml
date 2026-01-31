@@ -1,0 +1,9 @@
+[package]
+name = "shell-utils"
+version = "1.0.0"
+edition = "2024"
+description = "A small test program to showcase basic programming in Rust"
+
+[dependencies]
+clap = { version = "4.5.54", features = ["derive"] }
+regex = "1.12.2"
