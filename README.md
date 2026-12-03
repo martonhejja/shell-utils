@@ -1,5 +1,4 @@
 # shell-utils
-### Designation: `P1`
 
 This is a small test project that showcases basic programming in Rust.
 
