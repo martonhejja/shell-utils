@@ -1,6 +1,6 @@
 # shell-utils
 
-This is a small test project that showcases basic programming in Rust.
+I wanted to try some basic programming in Rust.
 
 ## Funtions
 Use these functions as subcommands: 
